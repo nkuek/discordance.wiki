@@ -37,7 +37,7 @@ Welcome to the Discordance wiki!
 ## 7. Production README
 
 - Brief explanation of what the app is and does
-- How to start development environment
+- How to start a development environment
 - Technologies used
 - Link to live site
 - Link to Wiki docs
