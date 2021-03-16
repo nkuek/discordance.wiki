@@ -1,6 +1,4 @@
-Welcome to the band-together wiki!
-
-
+Welcome to the Discordance wiki!
 
 ## 1. Hosting on Heroku
 
@@ -12,30 +10,29 @@ Welcome to the band-together wiki!
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating songs & likes)
 
-## 3. SongPosts
+## 3. Servers
 
-- Logged in users can create SongPosts to discuss a specific song
-- SongPosts will have:
-  - Post Title
-  - Song Title
-  - Album
-  - Artist
-  - Link to a specific song
-  - User Input
-  - "Notes" (comments)
+- Logged in users can create servers
+- 
+- Servers can be public or private
+- Servers will have:
+  - Name
+  - Server Image
 
-## 4. User Profile
+## 4. Channels Within Servers
 
-- Users have a public profile of their own posts (songs and "notes")
+- Logged in users that are members of the server can create channels
+- The channels will have:
+    - Names
 
-## 5. Notes (comments)
+## 5. Live Chat
 
-- Logged in users can create "notes" (comments on specific songs)
-- Users can view a list "notes" on the homepage
-- Logged in users can edit existing "notes"
+- Logged in users that are members of the server can post text in the channel's chat
+    - Should be able to edit or delete their own messages
+    - Other users can like/react to messages
 
-## 6. Search
-- Search by song title and user
+## 6. Direct Messaging
+- Live chat between two or more users
 
 ## 7. Production README
 
@@ -49,6 +46,7 @@ Welcome to the band-together wiki!
 - Code snippets to highlight the best code
 
 ## BONUS
-- Collection: By Genre
-- The upvote count is displayed for each song
-
+- Voice chat
+- Search functionality
+- User status
+    - Modal/dropdown with user's information
