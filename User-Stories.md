@@ -70,7 +70,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 As a first-time user who just wants to demo Discordance, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Discordance without having to go through the trouble of creating a new account.
 
 ### Questions 
-- Do demo users can view servers and channels that are members of? 
+- Can demo users view servers and channels that they are members of? 
 - Should the demo users be able to post? 
 ### Acceptance Criteria
 - When I choose the demo user option
