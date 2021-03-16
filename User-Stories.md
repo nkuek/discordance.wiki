@@ -71,14 +71,17 @@ As a first-time user who just wants to demo Discordance, I want to be able to tr
 
 ### Questions 
 - Can demo users view servers and channels that they are members of? 
-- Should the demo users be able to post? 
+- Should the demo user be able to discover new servers that they aren't members of?
+- Should the demo users be able to post messages in channels? 
+
 ### Acceptance Criteria
 - When I choose the demo user option
         - Then I will be redirected to the Home page with login "demo"
         - I will be logged in as a demo user
 - Given that I am a demo user
-    - Then I will be able to access pre-populated spots and reviews.
-    - Then I will be able to post persisting reviews and comments under the name "demo".
+    - Then I will be able to access and view pre-populated servers and channels.
+    - Them I will be able to discover new servers on the Home Page.
+    - Then I will be able to post persisting messages under the name "demo".
     - Then I will have all features of a logged-in user under "demo".
 
 ## Logout
@@ -94,15 +97,15 @@ As a logged-in user, I want to log out via a button on the navigation bar so tha
     - Redirect to login/home page
 
 
-## Spots
+## Servers
 
-As a user, when I access the home page there is a populated list of spots. I want to be able to search through the spots by title. I want to be able to click on a spot and be taken to a page containing details and reviews for the spot.
+As a user, when I access the home page there is a populated list of servers. I want to be able to click on a Server and be taken to a page containing details, channels, and messages for the Server.
 
 ### Questions
-- What happens when I click on a spot?
-    - I am redirected to the spot's info page spots/:id
+- What happens when I click on a Server?
+    - I am redirected to a channel on the server's page servers/:id/:channel_id
 - How do we populate without an API?
-    - We will find spots information through another source (ie Airbnb) and seed the database by hand.
+    - We will create information through another source (ie discord) and seed the database by hand.
 - What will the details page contain?
     - spot detail will be: title, description, price, availability, location, and reviews.
     - Spot reviews will be below the spot details.
