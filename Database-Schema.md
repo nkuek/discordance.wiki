@@ -1,6 +1,6 @@
 [Database Schema](https://drawsql.app/3headmonkeynyc/diagrams/discordance)
 
-![Database Schema](./images/database_schema.png)
+![Database Schema](https://github.com/nkuek/discordance/blob/main/images/database_schema.png)
 
 
 ***
