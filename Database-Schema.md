@@ -1,5 +1,4 @@
-[Database Schema](https://drawsql.app/3headmonkeynyc/diagrams/discordance)(:target="_blank")
-
+[Database Schema](https://drawsql.app/3headmonkeynyc/diagrams/discordance)
 
 
 
