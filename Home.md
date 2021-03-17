@@ -1,4 +1,4 @@
-Welcome to the discordance wiki!
+Welcome to the Discordance wiki!
 
 
 ## [Discordance]()
