@@ -20,6 +20,7 @@ Welcome to the Discordance wiki!
 - Servers will have:
   - Name
   - Server Image
+  - Description
 
 ## 4. Channels Within Servers
 
