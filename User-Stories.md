@@ -102,124 +102,65 @@ As a logged-in user, I want to log out via a button on the navigation bar so tha
 As a user, when I access the home page there is a populated list of servers. I want to be able to click on a Server and be taken to a page containing details, channels, and messages for the Server.
 
 ### Questions
+- What servers am I able to view?
 - What happens when I click on a Server?
-    - I am redirected to a channel on the server's page servers/:id/:channel_id
 - How do we populate without an API?
     - We will create information through another source (ie discord) and seed the database by hand.
-
-<!---
-your comment goes here
-and here
-
-
-
-
-- What will the details page contain?
-    - spot detail will be: title, description, price, availability, location, and reviews.
-    - Spot reviews will be below the spot details.
-- How will the search function work.
-    - Users will be able to enter a string into the header's search bar and have a page containing matching titles returned.
-### Acceptance Criteria
-- Given that I am a logged-in user and I click on a spot from the home page
-    - I will be taken to the spot's details page that will also contain a button to add the spot to my favorite spots.
-    - spot detail will be: title, description, price, availability, location, and reviews.
-    - spot reviews will be below the spot details.
-    - Layout will be similar to Airbnb.
-- Given that I am a public or logged in user
-    - When I enter a search string, matching titles will be returned on the same page.
-    - The layout of the page will match the layout of the home page.
-
-## Bookings
-As a logged-in user, I want to access my previous Bookings so that I can keep track of all spots visited.
-As a logged-in user, I want to access any available spot and be able to book it on a specific date.
-As a logged-in user, I want to access my Favorite spots list.
-
-### Questions
-- What happens when I click on my bookings? 
-   - I am redirected to my bookings page where you'll find a list of the user's previous bookings.
-- What happens when I book a spot?
-   - The booking is submitted to the host that posts the specified spot.
-- What happens when I add a spot to my favorite spot list?
-   - That action will add the specified spot to the user favorite spots list.
+- What will I be able to see on a server page?
 
 ### Acceptance Criteria
-- Given that I am a logged-in user
-    - When I navigate to the /bookings route
-    - Then I will be shown a list of all my current, previous, and future bookings
-- Given that I am on the booking page
-    - When I click on my current bookings
-    - Then I will be shown all the current bookings
-- Given that I am on the booking page 
-    - When I cancel a booking from the user current bookings
-    - Then that booking is no longer listed under current bookings
-- Give that I am on the homepage  
-    - When I add a spot to a Favorites
-    - Then that spot will be added
+- Given that I am a logged-in user, when I click on a `Server`
+    - Then I am redirected to a channel on the server's page servers/:id/:channel_id
+    - I will be able to see the list of channels, live chat, and members list.
+- Given that I am a logged-in user,
+    - I am only able to see the servers I have joined or created and any public servers in the home page.
+    - Private servers will be hidden from me if I am not a member.
+- Given that I am a logged-out user,
+    - I will only be able to view the home page to see public servers
 
+## Channels Within Servers
 
-## Spots Search
-As a user, I want to be able to search spots so that I can keep track of the spots I want to book and want to book. 
+As a user, when I access a server there is a populated list of channels. I want to be able to click on a `Channel` and be taken to a page containing the messages for the channel.
+
 ### Questions
-- How will this function be performed?
-    - Through AJAX/Javascript fetch request 
-- What will the different search filters? 
-    - Location, Availability, Price, and Google Maps on search 
-- How will the Spots Search be related to the user status booking? 
-    - These statuses will be made into the user booking page and cannot be added by multiple users at the same date
+- What can I post in the channels?
+- How can I interact with messages?
 
 ### Acceptance Criteria
-- Given that, I'm a logged-out user and
-    - When I'm on the / route
-    - Then there won't be an option to change the status of a booking
-- When I change the status of a booking, 
-    - Then that change will be stored in the database 
-- When I add a spot already book to my favorite spots  
-    - Then my spot will be kept on both favorites spots and bookings
+- Given that I am a logged-in user,
+    - Then I will only be able to post text messages in the channel live chat
 
+## Live Chat
 
-## Reviews
-As a logged-in user, I will be able to post a review on any spot visited and have it persist on the database.
+As a user, when I click on a server's channel, I will be able to see a populated list of messages from other users. I want to be able to post messages in the channel.
+
 ### Questions
-- Will the reviews be loaded asynchronously with AJAX or will it require a reload of the page?
-- Will a user be able to delete/edit a comment? 
-- Will there be any constraints on our review (max characters amount?)
-- Will there be a Textarea input available on the book page or will I need to be redirected to a different page to fill out a review?
+- Where can I post messages?
+- How can I interact with messages?
 
+### Acceptance Criteria
+- Given that I am a logged-in user,
+    - Then I will be able to post messages in a server's channel's input field
+    - Then I will be able to edit and delete my own messages
+    - Then I will be able to "like" other user's messages
+    - **Bonus** Then I will be able to "react" to other user's messages
 
+## Direct Messaging
+As a user, when I click on another user, I want to be able to message them directly via a private server.
 
+### Questions
+- What happens when I click on another user?
+- How can I interact with direct messages?
+- Will I be able to add more members to the direct message?
 
-Acceptance Criteria
-- When I am directed to the page of a specific spot
-    - I will see a Textarea input to add a review, with a button to submit my review
-- When I submit my review
-    - My review will persist under that spot
-- When I edit a review
-    -  I will be placed into an editing Textarea to change my review
-    -  My changes will persist on the review
-- When I delete a review
-    - The review will be removed from the spot on the DOM
-    - The review will be destroyed in our database/status of deleted will be added(potential recovery)
-### Acceptance Criteria 
-- When I am directed to the page of a specific spot
-    - I will see a Textarea input to add a review, with a button to submit my review
-- When I submit my review
-    - My review will persist under that spot
-- When I edit a review
-    -  I will be placed into an editing Textarea to change my review
-    -  My changes will persist on the review
-- When I delete a review
-    - The review will be removed from the spot on the DOM
-    - The review will be destroyed in our database/status of deleted will be added(potential recovery)
-
-
-
--->
-
+### Acceptance Criteria
+- When I click on another user
+    - Then I will see an input field where I can message them directly, which will create a new private server between us
+- Given that I am a logged in user,
+    - Then I will be able to edit and delete my own messages
+    - Then I will be able to "like" other user's messages
+    - **Bonus** Then I will be able to invite other people to the direct message server
 
 ***
 
 [Home](./home)     -     [Feature List](./feature-list)        -      [Frontend Routes](./frontend-routes)     -     [Database Schema](./database-schema)
-
-
-
-
