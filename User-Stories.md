@@ -106,6 +106,14 @@ As a user, when I access the home page there is a populated list of servers. I w
     - I am redirected to a channel on the server's page servers/:id/:channel_id
 - How do we populate without an API?
     - We will create information through another source (ie discord) and seed the database by hand.
+
+<!---
+your comment goes here
+and here
+
+
+
+
 - What will the details page contain?
     - spot detail will be: title, description, price, availability, location, and reviews.
     - Spot reviews will be below the spot details.
@@ -202,9 +210,9 @@ Acceptance Criteria
 - When I delete a review
     - The review will be removed from the spot on the DOM
     - The review will be destroyed in our database/status of deleted will be added(potential recovery)
-<!---
-your comment goes here
-and here
+
+
+
 -->
 
 
