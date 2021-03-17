@@ -180,7 +180,7 @@ As a logged-in user, I will be able to post a review on any spot visited and hav
 
 
 
-[//]: <>(### Acceptance Criteria) 
+Acceptance Criteria
 - When I am directed to the page of a specific spot
     - I will see a Textarea input to add a review, with a button to submit my review
 - When I submit my review
@@ -202,7 +202,10 @@ As a logged-in user, I will be able to post a review on any spot visited and hav
 - When I delete a review
     - The review will be removed from the spot on the DOM
     - The review will be destroyed in our database/status of deleted will be added(potential recovery)
-
+<!---
+your comment goes here
+and here
+-->
 
 
 ***
