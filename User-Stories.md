@@ -19,7 +19,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 - Should this story include allowing a user to reset their password?
     - Not yet -- maybe in a future story
 - Should logging in use session-based or use token-based authentication?
-    - We will use token-based auth for now
+    - We will use session-based auth for now
 
 ### Acceptance Criteria
 1. Given that I'm a logged-out user and
