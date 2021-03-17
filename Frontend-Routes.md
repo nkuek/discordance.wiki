@@ -1,6 +1,13 @@
 # Frontend Routes
 ***
 
+
+
+<!---
+your comment goes here
+and here
+
+
 User-facing routes
 ## **/**
 Log In Page
@@ -28,6 +35,10 @@ A list of all the visited or currently booked spots links.
 ## **/my/bookings/:name**
 
 Query all saved spots with relation to the specific user.
+
+
+-->
+
 
 
 
