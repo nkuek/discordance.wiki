@@ -15,7 +15,7 @@ Welcome to the Discordance wiki!
 ## 3. Servers
 
 - Logged in users can create servers
-- 
+- Server members will be able to add other members to the server
 - Servers can be public or private
 - Servers will have:
   - Name
