@@ -4,7 +4,7 @@
 
 ### Session
 - Login
-  - `GET /api/session
+  - `GET /api/session`
   - `POST /api/session`
 
 -Logout
