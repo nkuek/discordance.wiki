@@ -1,5 +1,14 @@
-Api Routes
+# Api Routes
 
+***
+
+### **Login** - `/login`
+
+### **Home** - `/home`
+
+### **Sign Up** - `/signup`
+
+### **Servers** - `/server/:id/:channel_id`
 
 
 
