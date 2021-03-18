@@ -2,19 +2,21 @@
 
 ***
 
-### **Login** - `/login`
+### Session
+- Login
+  - `GET /api/session
+  - `POST /api/session`
 
-### **Home** - `/home`
+-Logout
+  - `DELETE /api/session`
 
-### **Sign Up** - `/signup`
+- Signup
+  -  `POST /api/users`
 
-### **Servers** - `/server/:id/:channel_id`
-
-
-
-
-
-
+### Servers
+- `GET /api/servers`
+- `POST /api/servers`
+- `GET /api/servers/:id/:channel_id`
 
 ***
 [Home](./home) - [Feature List](./feature-list)  - [User Stories](./user-stories)   - [Frontend Routes](./frontend-routes)  -     [Database Schema](./database-schema)
