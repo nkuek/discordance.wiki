@@ -7,7 +7,7 @@
   - `GET /api/session`
   - `POST /api/session`
 
--Logout
+- Logout
   - `DELETE /api/session`
 
 - Signup
