@@ -163,4 +163,4 @@ As a user, when I click on another user, I want to be able to message them direc
 
 ***
 
-[Home](./home)     -     [Feature List](./feature-list)        -      [Frontend Routes](./frontend-routes)     - [API Routes](./api-routes)  -[Database Schema](./database-schema)
+[Home](./home)     -     [Feature List](./feature-list)        -      [Frontend Routes](./frontend-routes)     - [API Routes](./api-routes)  - [Database Schema](./database-schema)
