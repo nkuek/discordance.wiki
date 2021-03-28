@@ -34,9 +34,6 @@ Welcome to the Discordance wiki!
     - Should be able to edit or delete their own messages
     - Other users can like/react to messages
 
-## 6. Direct Messaging
-- Live chat between two or more users
-
 ## 7. Production README
 
 - Brief explanation of what the app is and does
@@ -53,7 +50,8 @@ Welcome to the Discordance wiki!
 - Search functionality
 - User status
     - Modal/dropdown with user's information
-
+- Direct Messaging
+  - Live chat between two or more users
 ***
 
 [Home](./home)     -     [User Stories](./user-stories)        -      [Frontend Routes](./frontend-routes)    - [API Routes](./api-routes) -  [Database Schema](./database-schema)
