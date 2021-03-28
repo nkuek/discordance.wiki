@@ -34,7 +34,7 @@ Welcome to the Discordance wiki!
     - Should be able to edit or delete their own messages
     - Other users can like/react to messages
 
-## 7. Production README
+## 6. Production README
 
 - Brief explanation of what the app is and does
 - How to start a development environment
