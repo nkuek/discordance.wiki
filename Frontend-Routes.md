@@ -1,11 +1,9 @@
 # Frontend Routes
 ***
 
-### **Login** - `/login`
-
 ### **Home** - `/home`
 
-### **Sign Up** - `/signup`
+### **Discover** `/discover`
 
 ### **Servers** - `/server/:id/:channel_id`
 
